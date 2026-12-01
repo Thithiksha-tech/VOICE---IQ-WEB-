@@ -39,3 +39,6 @@ dist/
 # OS & Editors
 .DS_Store
 .vscode/
+
+*.zip
+backend/uploads/
